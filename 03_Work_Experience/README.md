@@ -1,89 +1,39 @@
 # Work Experience
 
-# ESAB India Limited
-
-## Maintenance Engineer
-
-**Duration:** 2026 – Present
+Practical industrial hardware, electrical drive, and system diagnostic experience supporting a transition into **core R&D, power electronics & control systems, and hardware verification & validation (V&V)**.
 
 ---
 
-# Professional Summary
+## ESAB India Limited
 
-Currently working as a Maintenance Engineer at ESAB India Limited, contributing to the maintenance and reliability of industrial manufacturing equipment.
+### Maintenance Engineer — Electrical & Drive Systems
+**Location:** Chennai | **Duration:** July 2026 – Present *(Rotational Shifts)*
 
-This role has provided practical exposure to industrial electrical systems, machine troubleshooting, preventive maintenance, safety procedures, and production support in a manufacturing environment.
+#### Key Work & Engineering Contributions
+- **Automated Thermal Relay Control System:** Designed and commissioned a temperature-based relay control system to sequence and interlock three pump motors across a cooling tank, hot water tank, and cooling tower for industrial thermal management.
+- **Power Distribution & Changeovers:** Handled preventive and breakdown electrical maintenance, utility/junction box wiring, and EB-to-DG power changeovers across 400V three-phase plant systems.
+- **Drives, PLCs & Diagnostics:** Performed fault diagnostics and parameter/status checks on **Lenze Variable Frequency Drives (VFDs)**, **Siemens PLCs**, and 400V three-phase inverter/rectifier welding power sources, alongside motor/encoder checks and root cause analysis (RCA).
 
-Working in industry has strengthened my understanding of how engineering principles are applied to maintain productivity, equipment reliability, and operational efficiency.
-
----
-
-# Core Responsibilities
-
-- Preventive maintenance of industrial equipment
-- Breakdown maintenance and troubleshooting
-- Electrical fault identification
-- Root Cause Analysis (RCA)
-- Machine inspection
-- Electrical component replacement
-- Production support
-- Following safety procedures
-- Documentation of maintenance activities
+#### Technical Exposure
+- 400V three-phase power distribution & EB/DG changeover switching
+- Lenze VFDs, Siemens PLCs, relays, contactors, and sensors
+- Industrial thermal/pump sequencing, motor & encoder checks, and electrical safety
 
 ---
 
-# Technical Exposure
+## Monotech Systems Limited
 
-During my work, I gained practical exposure to:
+### Service Engineer Trainee
+**Location:** Chennai | **Duration:** November 2025 – June 2026
 
-- Industrial Electrical Systems
-- Industrial Sensors
-- Motors
-- Variable Frequency Drives (VFD)
-- Control Panels
-- Relays and Contactors
-- Power Distribution
-- Preventive Maintenance Systems
-- Manufacturing Environment
+#### Key Work & Engineering Contributions
+- **Board-Level & Subsystem Diagnostics:** Performed power supply diagnostics, fault isolation, and sensor calibration on refurbished **Ricoh 2D production printers**.
+- **Functional Verification:** Checked electromechanical and electronic sub-assemblies to verify stable operation prior to handover.
 
 ---
 
-# Skills Developed
+## Skills & Takeaways for R&D / V&V
 
-## Technical Skills
-
-- Troubleshooting methodology
-- Industrial safety
-- Equipment inspection
-- Fault diagnosis
-- Electrical maintenance
-- Reading engineering drawings
-- Preventive maintenance planning
-
----
-
-## Professional Skills
-
-- Problem Solving
-- Team Collaboration
-- Communication
-- Documentation
-- Time Management
-- Continuous Learning
-- Adaptability
-
----
-
-# Engineering Learning
-
-Working in industry has helped me understand that successful engineering is not only about designing systems but also about maintaining their reliability, minimizing downtime, and improving operational efficiency.
-
-This experience has strengthened my analytical thinking and motivated me to continue learning Industrial Automation, PLC Programming, Robotics, and Industry 4.0 technologies.
-
----
-
-# Future Direction
-
-My industrial experience serves as the practical foundation for my long-term goal of becoming an Automation and Industry 4.0 Engineer.
-
-I continue expanding my knowledge through engineering projects, technical documentation, certifications, and continuous learning to bridge practical industrial experience with advanced automation technologies.
+- **Diagnostic Discipline:** Structured fault isolation, root cause analysis (RCA), schematic reading, and verification mindset from real hardware faults.
+- **System & Control Awareness:** Understanding how sensors, relays, drives, and power stages interact—and where edge cases or thermal/electrical stresses occur.
+- **Ongoing Transition:** Pairing shop-floor hardware familiarity with **MATLAB/Simulink**, **LTspice**, **Embedded C / FreeRTOS**, and structured **verification & validation** practices.
